@@ -2,7 +2,8 @@ Welcome to the backlog-power-ups wiki!
 
 # Features:
 - [x] Preference
-- [x] PreferenceをApplyボタンで反映させて、画面リロード
+    - [x] PreferenceをApplyボタンで反映させて、画面リロード
+    - [x] Preferenceの多言語化
 - [x] Auto fill for resolution 
 - [x] Copy issue to another project
 
