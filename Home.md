@@ -54,3 +54,4 @@ Welcome to the backlog-power-ups wiki!
 - [ ] wikiの新規追加の際、ディレクトリを補完する機能が欲しい
 - [ ] 課題内でコメントをピンどめできるようにしてほしい
 - [ ] Issue TypeはAdvanced SearchではなくSearchで簡単に絞り込みたい。また、OpenとIn Progressの組でも簡単に絞り込みたい
+- [ ] お知らせをユーザーで絞り込み
