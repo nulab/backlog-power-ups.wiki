@@ -57,3 +57,4 @@ Welcome to the backlog-power-ups wiki!
 - [ ] ガントチャートの横軸を週単位/旬単位/月単位に表示切替を可能とする。
 - [ ] 課題内でコメントをピンどめできるようにしてほしい
 - [ ] Issue TypeはAdvanced SearchではなくSearchで簡単に絞り込みたい。また、OpenとIn Progressの組でも簡単に絞り込みたい
+- [ ] Backlog Card対応 (https://xxx.backlog.com/view/embed/XXXX-12345)
