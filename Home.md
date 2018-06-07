@@ -19,6 +19,7 @@ Welcome to the backlog-power-ups wiki!
 - [x] ダッシュボードに個人のガントチャートを追加して欲しい。（ガントへのリンクを自分の課題に追加）
 - [x] 課題の検索結果の列を並び替え
 - [x] 予定時間と実績時間の集計
+- [ ] Backlog Card対応 (https://xxx.backlog.com/view/embed/XXXX-12345)
 
 # Next(優先度高のものが基本上に来ている)
 - [ ] ガントドラッグ&ドロップ
@@ -57,4 +58,3 @@ Welcome to the backlog-power-ups wiki!
 - [ ] ガントチャートの横軸を週単位/旬単位/月単位に表示切替を可能とする。
 - [ ] 課題内でコメントをピンどめできるようにしてほしい
 - [ ] Issue TypeはAdvanced SearchではなくSearchで簡単に絞り込みたい。また、OpenとIn Progressの組でも簡単に絞り込みたい
-- [ ] Backlog Card対応 (https://xxx.backlog.com/view/embed/XXXX-12345)
