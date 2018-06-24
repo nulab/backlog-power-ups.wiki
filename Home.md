@@ -19,10 +19,10 @@ Welcome to the backlog-power-ups wiki!
 - [x] ダッシュボードに個人のガントチャートを追加して欲しい。（ガントへのリンクを自分の課題に追加）
 - [x] 課題の検索結果の列を並び替え
 - [x] 予定時間と実績時間の集計
-- [ ] Backlog Card対応 (https://xxx.backlog.com/view/embed/XXXX-12345)
+- [x] Backlog Card対応 (https://xxx.backlog.com/view/embed/XXXX-12345)
+- [x] ガントドラッグ&ドロップ
 
 # Next(優先度高のものが基本上に来ている)
-- [ ] ガントドラッグ&ドロップ
 - [ ] 一括アップロード
 - [ ] 課題間リンク
 - [ ] 子課題を常に展開
